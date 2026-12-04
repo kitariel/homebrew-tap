@@ -3,7 +3,9 @@
 Homebrew casks by kitariel.
 
 ```bash
-brew install --cask kitariel/tap/rulose
+brew tap kitariel/tap
+brew trust --cask kitariel/tap/rulose   # Homebrew asks you to trust casks from outside its own taps
+brew install --cask rulose
 ```
 
 | Cask | What it is |

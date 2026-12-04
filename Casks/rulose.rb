@@ -1,6 +1,6 @@
 # Homebrew cask for Rulose. The live copy is in github.com/kitariel/homebrew-tap (Casks/rulose.rb);
 # after each release, update version and sha256 there (release.sh prints the sha256).
-#   brew install --cask kitariel/tap/rulose
+#   brew tap kitariel/tap && brew trust --cask kitariel/tap/rulose && brew install --cask rulose
 cask "rulose" do
   version "0.1.0"
   sha256 "b22e75b63c429c4b0e3d675e0b0a81796dc6831ef1403e0a8c36aca27aeead06"
@@ -10,7 +10,7 @@ cask "rulose" do
   desc "Menu bar list of running localhost dev servers, with CPU and memory by app"
   homepage "https://github.com/kitariel/rulose"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Rulose.app"
 
