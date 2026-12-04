@@ -2,8 +2,8 @@
 # after each release, update version and sha256 there (release.sh prints the sha256).
 #   brew tap kitariel/tap && brew trust --cask kitariel/tap/rulose && brew install --cask rulose
 cask "rulose" do
-  version "0.1.0"
-  sha256 "b22e75b63c429c4b0e3d675e0b0a81796dc6831ef1403e0a8c36aca27aeead06"
+  version "0.1.1"
+  sha256 "402210800c919b0e87a4df55fea41b2f9c0c9a8261696cb1557b9e76c077ec63"
 
   url "https://github.com/kitariel/rulose/releases/download/v#{version}/Rulose-#{version}.dmg"
   name "Rulose"
@@ -20,10 +20,4 @@ cask "rulose" do
     "~/Library/Application Support/Rulose",
     "~/Library/Preferences/app.rulose.Rulose.plist",
   ]
-
-  caveats <<~EOS
-    Rulose is not notarized by Apple yet. The first time you open it, macOS will
-    say it can't verify the developer: open System Settings → Privacy & Security
-    and click "Open Anyway" next to Rulose.
-  EOS
 end
