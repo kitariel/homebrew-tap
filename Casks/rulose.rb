@@ -5,7 +5,7 @@ cask "rulose" do
   version "0.1.3"
   sha256 "6cbcd57c3f70b81615db17ff490303df4969250c73d2b40025821bff525d5667"
 
-  url "https://github.com/kitariel/rulose/releases/download/v#{version}/Rulose-#{version}.dmg"
+  url "https://github.com/kitariel/rulose-releases/releases/download/v#{version}/Rulose-#{version}.dmg"
   name "Rulose"
   desc "Menu bar list of running localhost dev servers, with CPU and memory by app"
   homepage "https://rulose.app"
